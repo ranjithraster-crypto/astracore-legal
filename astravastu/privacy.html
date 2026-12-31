@@ -14,16 +14,23 @@
 <body>
   <p><a href="index.html">&larr; AstraVastu Legal Home</a></p>
   <h1>AstraVastu Privacy Policy</h1>
-  <p><em>Effective Date: December 31, 2026 &middot; App ID: <code>com.astracore.astravastu</code></em></p>
-  <h2>1. 100% On-Device Processing &middot; Zero Developer Servers</h2>
-  <p>AstraVastu runs every NOAA WMM-2025 geomagnetic declination calculation, deterministic floor-plan computer-vision contour trace, exact Shoelace polygon centroid computation, 9&times;9 / 8&times;8 Mandala projection, 25-treatise audit, 60-FAQ query engine, and 300-DPI vector PDF export 100% locally on your device. AstraCore Studio operates zero cloud databases, zero third-party analytics SDKs, zero advertising SDKs, and zero cloud AI/LLM endpoints.</p>
-  <h2>2. Ephemeral Floor-Plan Auto-Shred (Default ON)</h2>
-  <p>Home floor plans are private physical-security information. By default, uploaded blueprint photos reside strictly inside bounded volatile RAM (&le; 8 MB working buffer) during on-device wall tracing and are overwritten and shredded immediately upon audit completion, cancellation, or app backgrounding. Only compact mathematical room coordinates are stored locally in hardware-encrypted AES-256-GCM storage (Apple Keychain / Android Keystore <code>noBackupFilesDir</code>).</p>
-  <h2>3. Ephemeral Declination-Only Location &amp; Camera</h2>
-  <p>Approximate location (only if granted while on the Compass tab) computes local WMM-2025 magnetic declination and hemisphere solar context purely in RAM. GPS coordinates are never written to disk, never uploaded, and never printed in PDFs. Manual city presets work offline with zero location permission. The optional AR Room Compass HUD uses ephemeral live camera frames exclusively on-device and never saves photos or video.</p>
-  <h2>4. One-Tap Delete All Data &amp; Crypto-Shred</h2>
-  <p>At any time in <em>Tools &rarr; Privacy &amp; Crypto-Shred Vault</em>, you can permanently destroy your hardware AES-256-GCM encryption key and overwrite all saved property files and temporary PDF exports. Subscription status is verified directly with Apple App Store / Google Play and stored separately with zero personal data.</p>
-  <h2>5. Contact</h2>
+  <p><em>Effective Date: December 31, 2026 &middot; Version 4.0 &middot; App ID: <code>com.astracore.astravastu</code></em></p>
+  <h2>1. 100% On-Device Core Engine &middot; Optional Opt-In Stateless Cloud AI</h2>
+  <p>AstraVastu runs every NOAA WMM-2025 geomagnetic declination calculation, Apple RoomPlan LiDAR / 60-second Guided Walk scan, on-device OCR &amp; floor-plan contour trace, exact Shoelace polygon centroid computation, 9&times;9 / 8&times;8 / 10&times;10 Asana Mandala projection, 8-scale NBC &amp; IS-2470 engineering safety check, 25-treatise audit, 60-FAQ query engine, and 300-DPI vector PDF export 100% locally on your device. AstraCore Studio operates zero user databases, zero third-party analytics SDKs, and zero advertising SDKs.</p>
+  <h2>2. Optional Stateless Cloud Photo Inspector &amp; Interactive Vastu Architect (Default OFF)</h2>
+  <p>In AstraVastu v4.0, you may optionally opt in to the <em>Cloud Room/Brochure Photo Inspector</em> or <em>Two-Way Interactive Vastu Architect</em>. This feature is <strong>strictly OFF by default</strong> until you explicitly enable it in-app. When enabled and invoked:</p>
+  <ul>
+    <li>Requests are transmitted over HTTPS exclusively to our stateless Cloud Run microservice, which invokes Google Gemini with <code>store=False</code> (no server-side conversation history, zero database storage, zero Cloud Storage writes, and zero model training on your photos or text).</li>
+    <li>Uploaded room or brochure images are decoded strictly in volatile server RAM for the duration of the single HTTP request and immediately discarded upon response.</li>
+    <li>Only a random anonymous app-installation UUID (never your name, email, phone, account ID, or GPS coordinates) is sent in an HTTP header strictly for abuse rate limiting, and is rotated immediately if you tap <em>Crypto-Shred</em>.</li>
+  </ul>
+  <h2>3. Ephemeral Floor-Plan Auto-Shred (Default ON)</h2>
+  <p>Home floor plans are private physical-security information. By default, uploaded blueprint photos reside strictly inside bounded volatile RAM (&le; 8 MB working buffer) during on-device wall tracing and OCR room labeling, and are overwritten and shredded immediately upon audit completion, cancellation, or app backgrounding. Only compact mathematical room coordinates are stored locally in hardware-encrypted AES-256-GCM storage (Apple Keychain / Android Keystore <code>noBackupFilesDir</code>).</p>
+  <h2>4. Ephemeral Declination-Only Location &amp; Camera / LiDAR</h2>
+  <p>Approximate location (only if granted while on the Compass tab) computes local WMM-2025 magnetic declination and hemisphere solar context purely in RAM. GPS coordinates are never written to disk, never uploaded, and never printed in PDFs. Manual city presets work offline with zero location permission. The optional AR Room Compass HUD and Apple RoomPlan LiDAR 3D scanner run exclusively on-device and never save photos or video.</p>
+  <h2>5. One-Tap Delete All Data &amp; Crypto-Shred</h2>
+  <p>At any time in <em>Tools &rarr; Privacy &amp; Crypto-Shred Vault</em>, you can permanently destroy your hardware AES-256-GCM encryption key, rotate your anonymous device rate-limit UUID, reset your optional Cloud AI toggle to OFF, and overwrite all saved property files and temporary PDF exports. Subscription status is verified directly with Apple App Store / Google Play and stored separately with zero personal data.</p>
+  <h2>6. Contact</h2>
   <p>Questions or privacy requests: <a href="mailto:ranjithraster@gmail.com">ranjithraster@gmail.com</a></p>
 </body>
 </html>
